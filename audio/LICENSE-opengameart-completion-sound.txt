@@ -1,0 +1,6 @@
+Completion sound.
+Source: https://opengameart.org/content/completion-sound
+File used: completetask_0.mp3, converted to WAV for Safari compatibility.
+Author: Brandon Morris (submitted by HaelDB)
+License: CC0
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
